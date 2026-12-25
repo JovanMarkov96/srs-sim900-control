@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srs-sim900-control"
+version = "0.1.0"
+description = "Python control library for the SRS SIM900 mainframe and SIM9xx modules"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "srs-sim900-control contributors"}
+]
+license = {text = "MIT"}
+dependencies = [
+  "pyvisa>=1.13",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
